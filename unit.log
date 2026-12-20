@@ -1,0 +1,47 @@
+/usr/local/lib/python3.10/dist-packages/hypothesis/database.py:57: HypothesisWarning: The database setting is not configured, and the default location is unusable - falling back to an in-memory database for this session.  path='/checkout/.hypothesis/examples'
+  warnings.warn(
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.0.0, pluggy-1.4.0 -- /usr/bin/python
+hypothesis profile 'default' -> database=InMemoryExampleDatabase({})
+rootdir: /checkout/tests
+configfile: pytest.ini
+plugins: shard-0.1.2, hypothesis-5.35.1, flakefinder-1.1.0, xdist-3.5.0, rerunfailures-13.0, xdoctest-1.0.2
+collecting ... collected 21 items
+Running 21 items in this shard: unit/test_profiling.py::test_timing_window[0-0-0-4-expected0], unit/test_profiling.py::test_timing_window[3-2-4-7-expected1], unit/test_profiling.py::test_timing_window[0-2-8-4-expected2], unit/test_profiling.py::test_timing_window[5-2-3-6-expected3], unit/test_profiling.py::test_memory_only_capture[0], unit/test_profiling.py::test_memory_only_capture[1], unit/test_profiling.py::test_invalid_profiling_config[fields0-profile_step_start], unit/test_profiling.py::test_invalid_profiling_config[fields1-profile_step_stop], unit/test_profiling.py::test_invalid_profiling_config[fields2-memory_profiling_path], unit/test_profiling.py::test_nsight_range_closes_on_interrupted_step, unit/test_eval_loss_logging.py::test_eval_loss_logging_defaults_to_blended, unit/test_eval_loss_logging.py::test_eval_loss_logging_uses_configured_subset_names, unit/test_eval_loss_logging.py::test_eval_loss_logging_invalid_name_length_fails, unit/test_eval_loss_logging.py::test_eval_loss_logging_rejects_data_path_split_for_separate_mode, unit/test_eval_loss_logging.py::test_weighted_mix_aggregates_loss_before_perplexity, unit/test_eval_loss_logging.py::test_evaluate_named_data_iterators_logs_subsets_and_blended_metric, neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_without_config_dir, neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_without_yml_suffix, neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_with_hostfile_param, neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_with_config_dir, neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_neox_args
+
+tests/unit/test_profiling.py::test_timing_window[0-0-0-4-expected0] PASSED [  4%]
+tests/unit/test_profiling.py::test_timing_window[3-2-4-7-expected1] PASSED [  9%]
+tests/unit/test_profiling.py::test_timing_window[0-2-8-4-expected2] PASSED [ 14%]
+tests/unit/test_profiling.py::test_timing_window[5-2-3-6-expected3] PASSED [ 19%]
+tests/unit/test_profiling.py::test_memory_only_capture[0] PASSED         [ 23%]
+tests/unit/test_profiling.py::test_memory_only_capture[1] PASSED         [ 28%]
+tests/unit/test_profiling.py::test_invalid_profiling_config[fields0-profile_step_start] PASSED [ 33%]
+tests/unit/test_profiling.py::test_invalid_profiling_config[fields1-profile_step_stop] PASSED [ 38%]
+tests/unit/test_profiling.py::test_invalid_profiling_config[fields2-memory_profiling_path] PASSED [ 42%]
+tests/unit/test_profiling.py::test_nsight_range_closes_on_interrupted_step PASSED [ 47%]
+tests/unit/test_eval_loss_logging.py::test_eval_loss_logging_defaults_to_blended PASSED [ 52%]
+tests/unit/test_eval_loss_logging.py::test_eval_loss_logging_uses_configured_subset_names PASSED [ 57%]
+tests/unit/test_eval_loss_logging.py::test_eval_loss_logging_invalid_name_length_fails PASSED [ 61%]
+tests/unit/test_eval_loss_logging.py::test_eval_loss_logging_rejects_data_path_split_for_separate_mode PASSED [ 66%]
+tests/unit/test_eval_loss_logging.py::test_weighted_mix_aggregates_loss_before_perplexity PASSED [ 71%]
+tests/unit/test_eval_loss_logging.py::test_evaluate_named_data_iterators_logs_subsets_and_blended_metric PASSED [ 76%]
+tests/neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_without_config_dir PASSED [ 80%]
+tests/neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_without_yml_suffix PASSED [ 85%]
+tests/neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_with_hostfile_param PASSED [ 90%]
+tests/neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_deepy_args_with_config_dir PASSED [ 95%]
+tests/neox_args/test_neoxargs_commandline.py::test_neoxargs_consume_neox_args PASSED [100%]
+
+=============================== warnings summary ===============================
+<string>:8
+  <string>:8: PytestDeprecationWarning: A private pytest class or function was used.
+
+unit/test_profiling.py::test_timing_window[0-0-0-4-expected0]
+  /checkout/tests/conftest.py:43: UserWarning: Running test without verifying torch version, please provide an expected torch version with --torch_ver
+    warnings.warn(
+
+unit/test_profiling.py::test_timing_window[0-0-0-4-expected0]
+  /checkout/tests/conftest.py:52: UserWarning: Running test without verifying cuda version, please provide an expected cuda version with --cuda_ver
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 21 passed, 3 warnings in 11.62s ========================

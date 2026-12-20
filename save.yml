@@ -1,0 +1,28 @@
+checkpoint_factor: 3
+data_impl: mmap
+data_path: logs/profiling/data/sample_text_document
+eval_iters: 0
+global_num_gpus: 1
+gradient_accumulation_steps: 2
+hidden_size: 128
+log_interval: 1
+lr_decay_iters: 6
+max_position_embeddings: 128
+num_attention_heads: 4
+num_gpus: 1
+num_layers: 2
+num_workers: 0
+optimizer:
+  params:
+    lr: 0.01
+  type: sgd
+pipe_parallel_size: 0
+pos_emb: rotary
+precision: fp32
+save: logs/profiling/resume/checkpoints
+seq_length: 128
+split: 100,0,0
+tokenizer_type: CharLevelTokenizer
+train_iters: 3
+train_micro_batch_size_per_gpu: 2
+use_wandb: false
